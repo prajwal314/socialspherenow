@@ -417,30 +417,6 @@ export default function Home() {
 					</div>
 				</header>
 
-				{/* Trending Events Section */}
-				<section className="mb-8 rounded-2xl border border-orange-400/20 bg-gradient-to-r from-orange-500/10 via-pink-500/10 to-purple-500/10 p-5 sm:p-6">
-					<div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-						<div>
-							<div className="mb-2 flex items-center gap-2">
-								<span className="text-xl">🔥</span>
-								<h2 className="text-lg font-semibold text-white">
-									Trending Events
-								</h2>
-							</div>
-							<p className="text-sm text-gray-300">
-								Find people who want to celebrate, explore, and make memories together.
-							</p>
-						</div>
-						<button
-							type="button"
-							onClick={() => setIsModalOpen(true)}
-							className="shrink-0 rounded-full bg-[#0c8b96] px-5 py-2.5 text-sm font-medium text-white transition-all hover:scale-[1.02] hover:shadow-lg hover:shadow-cyan-900/30"
-						>
-							search your garba partner
-						</button>
-					</div>
-				</section>
-
 				{/* Suggested Companions Section */}
 				<section className="mb-8">
 					<div className="flex items-center justify-between mb-4">
